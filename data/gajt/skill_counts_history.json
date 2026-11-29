@@ -1,4 +1,37 @@
 {
+  "2026-11-29": {
+    "ElevenLabs": 3,
+    "AI Agent": 5,
+    "SQL": 14,
+    "Kubernetes": 5,
+    "Claude": 15,
+    "PostgreSQL": 5,
+    "Terraform": 7,
+    "Python": 21,
+    "dbt": 3,
+    "BigQuery": 3,
+    "Snowflake": 11,
+    "MLflow": 2,
+    "LLM": 17,
+    "Spark": 2,
+    "Airflow": 1,
+    "MCP": 6,
+    "gRPC": 2,
+    "Cursor": 5,
+    "Copilot": 4,
+    "Kafka": 4,
+    "Transformer": 1,
+    "RAG": 2,
+    "Fine-tuning": 2,
+    "Docker": 6,
+    "Voice AI": 2,
+    "Gemini": 4,
+    "PyTorch": 1,
+    "JAX": 1,
+    "TensorRT": 1,
+    "vLLM": 1,
+    "Redis": 1
+  },
   "2026-11-28": {
     "Snowflake": 6,
     "ElevenLabs": 1,
@@ -1781,20 +1814,5 @@
     "Copilot": 1,
     "Spark": 1,
     "Kafka": 1
-  },
-  "2026-09-30": {
-    "LLM": 8,
-    "SQL": 3,
-    "AI Agent": 6,
-    "Redis": 1,
-    "PostgreSQL": 3,
-    "Kubernetes": 7,
-    "Claude": 2,
-    "Terraform": 2,
-    "gRPC": 1,
-    "Python": 7,
-    "dbt": 1,
-    "Snowflake": 1,
-    "Docker": 1
   }
 }

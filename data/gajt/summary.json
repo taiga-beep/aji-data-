@@ -1,204 +1,199 @@
 {
-  "lastUpdated": "2026-11-27T15:47:33Z",
+  "lastUpdated": "2026-11-29T03:28:15Z",
   "meta": {
-    "lastVerified": "2026-11-28",
+    "lastVerified": "2026-11-29",
     "sourceUrls": [
       "https://remoteok.com/api",
       "https://weworkremotely.com/categories/remote-programming-jobs.rss"
     ],
     "totalJobsScanned": 125,
     "updateCycleHours": 24,
-    "nextUpdateISO": "2026-11-28T15:47:33Z"
+    "nextUpdateISO": "2026-11-30T03:28:15Z"
   },
   "streakDays": 1,
   "monthlyRanking": [
     {
       "rank": 1,
-      "skill": "LLM",
-      "category": "LLM・基盤モデル",
-      "currentMonth": 16,
-      "prevMonth": 17,
-      "changePct": -5.9,
-      "changeDir": "down"
+      "skill": "Python",
+      "category": "データ・インフラ",
+      "currentMonth": 21,
+      "prevMonth": 13,
+      "changePct": 61.5,
+      "changeDir": "up"
     },
     {
       "rank": 2,
-      "skill": "Python",
-      "category": "データ・インフラ",
-      "currentMonth": 13,
-      "prevMonth": 18,
-      "changePct": -27.8,
-      "changeDir": "down"
+      "skill": "LLM",
+      "category": "LLM・基盤モデル",
+      "currentMonth": 17,
+      "prevMonth": 16,
+      "changePct": 6.2,
+      "changeDir": "up"
     },
     {
       "rank": 3,
       "skill": "Claude",
       "category": "LLM・基盤モデル",
-      "currentMonth": 12,
-      "prevMonth": 11,
-      "changePct": 9.1,
+      "currentMonth": 15,
+      "prevMonth": 12,
+      "changePct": 25.0,
       "changeDir": "up"
     },
     {
       "rank": 4,
       "skill": "SQL",
       "category": "データ・インフラ",
-      "currentMonth": 11,
-      "prevMonth": 16,
-      "changePct": -31.2,
-      "changeDir": "down"
+      "currentMonth": 14,
+      "prevMonth": 11,
+      "changePct": 27.3,
+      "changeDir": "up"
     },
     {
       "rank": 5,
-      "skill": "MCP",
-      "category": "LLM・基盤モデル",
-      "currentMonth": 8,
-      "prevMonth": 10,
-      "changePct": -20.0,
-      "changeDir": "down"
+      "skill": "Snowflake",
+      "category": "データ・インフラ",
+      "currentMonth": 11,
+      "prevMonth": 6,
+      "changePct": 83.3,
+      "changeDir": "up"
     },
     {
       "rank": 6,
-      "skill": "Snowflake",
-      "category": "データ・インフラ",
-      "currentMonth": 6,
-      "prevMonth": 6,
-      "changePct": 0.0,
-      "changeDir": "flat"
+      "skill": "Terraform",
+      "category": "クラウド・デプロイ",
+      "currentMonth": 7,
+      "prevMonth": 3,
+      "changePct": 133.3,
+      "changeDir": "up"
     },
     {
       "rank": 7,
-      "skill": "Gemini",
+      "skill": "MCP",
       "category": "LLM・基盤モデル",
       "currentMonth": 6,
-      "prevMonth": 3,
-      "changePct": 100.0,
-      "changeDir": "up"
+      "prevMonth": 8,
+      "changePct": -25.0,
+      "changeDir": "down"
     },
     {
       "rank": 8,
       "skill": "Docker",
       "category": "クラウド・デプロイ",
-      "currentMonth": 5,
-      "prevMonth": 7,
-      "changePct": -28.6,
-      "changeDir": "down"
+      "currentMonth": 6,
+      "prevMonth": 5,
+      "changePct": 20.0,
+      "changeDir": "up"
     },
     {
       "rank": 9,
       "skill": "AI Agent",
       "category": "エージェント・マルチモーダル",
-      "currentMonth": 4,
+      "currentMonth": 5,
       "prevMonth": 4,
-      "changePct": 0.0,
-      "changeDir": "flat"
+      "changePct": 25.0,
+      "changeDir": "up"
     },
     {
       "rank": 10,
       "skill": "Kubernetes",
       "category": "クラウド・デプロイ",
-      "currentMonth": 3,
-      "prevMonth": 7,
-      "changePct": -57.1,
-      "changeDir": "down"
+      "currentMonth": 5,
+      "prevMonth": 3,
+      "changePct": 66.7,
+      "changeDir": "up"
     },
     {
       "rank": 11,
-      "skill": "Copilot",
-      "category": "エージェント・マルチモーダル",
-      "currentMonth": 3,
-      "prevMonth": 3,
-      "changePct": 0.0,
-      "changeDir": "flat"
+      "skill": "PostgreSQL",
+      "category": "データ・インフラ",
+      "currentMonth": 5,
+      "prevMonth": 2,
+      "changePct": 150.0,
+      "changeDir": "up"
     },
     {
       "rank": 12,
-      "skill": "Terraform",
-      "category": "クラウド・デプロイ",
-      "currentMonth": 3,
-      "prevMonth": 7,
-      "changePct": -57.1,
-      "changeDir": "down"
+      "skill": "Cursor",
+      "category": "エージェント・マルチモーダル",
+      "currentMonth": 5,
+      "prevMonth": 2,
+      "changePct": 150.0,
+      "changeDir": "up"
     },
     {
       "rank": 13,
-      "skill": "Kafka",
-      "category": "データ・インフラ",
-      "currentMonth": 3,
-      "prevMonth": 6,
-      "changePct": -50.0,
-      "changeDir": "down"
+      "skill": "Copilot",
+      "category": "エージェント・マルチモーダル",
+      "currentMonth": 4,
+      "prevMonth": 3,
+      "changePct": 33.3,
+      "changeDir": "up"
     },
     {
       "rank": 14,
-      "skill": "Voice AI",
-      "category": "エージェント・マルチモーダル",
-      "currentMonth": 2,
-      "prevMonth": 0,
-      "changePct": 0.0,
-      "changeDir": "flat"
+      "skill": "Kafka",
+      "category": "データ・インフラ",
+      "currentMonth": 4,
+      "prevMonth": 3,
+      "changePct": 33.3,
+      "changeDir": "up"
     },
     {
       "rank": 15,
-      "skill": "Prompt Engineering",
+      "skill": "Gemini",
       "category": "LLM・基盤モデル",
-      "currentMonth": 2,
-      "prevMonth": 3,
+      "currentMonth": 4,
+      "prevMonth": 6,
       "changePct": -33.3,
       "changeDir": "down"
     },
     {
       "rank": 16,
+      "skill": "ElevenLabs",
+      "category": "エージェント・マルチモーダル",
+      "currentMonth": 3,
+      "prevMonth": 1,
+      "changePct": 200.0,
+      "changeDir": "up"
+    },
+    {
+      "rank": 17,
+      "skill": "dbt",
+      "category": "データ・インフラ",
+      "currentMonth": 3,
+      "prevMonth": 1,
+      "changePct": 200.0,
+      "changeDir": "up"
+    },
+    {
+      "rank": 18,
+      "skill": "BigQuery",
+      "category": "データ・インフラ",
+      "currentMonth": 3,
+      "prevMonth": 1,
+      "changePct": 200.0,
+      "changeDir": "up"
+    },
+    {
+      "rank": 19,
+      "skill": "MLflow",
+      "category": "MLエンジニアリング",
+      "currentMonth": 2,
+      "prevMonth": 1,
+      "changePct": 100.0,
+      "changeDir": "up"
+    },
+    {
+      "rank": 20,
       "skill": "Spark",
       "category": "データ・インフラ",
       "currentMonth": 2,
       "prevMonth": 2,
       "changePct": 0.0,
       "changeDir": "flat"
-    },
-    {
-      "rank": 17,
-      "skill": "Cursor",
-      "category": "エージェント・マルチモーダル",
-      "currentMonth": 2,
-      "prevMonth": 3,
-      "changePct": -33.3,
-      "changeDir": "down"
-    },
-    {
-      "rank": 18,
-      "skill": "PostgreSQL",
-      "category": "データ・インフラ",
-      "currentMonth": 2,
-      "prevMonth": 2,
-      "changePct": 0.0,
-      "changeDir": "flat"
-    },
-    {
-      "rank": 19,
-      "skill": "ElevenLabs",
-      "category": "エージェント・マルチモーダル",
-      "currentMonth": 1,
-      "prevMonth": 0,
-      "changePct": 0.0,
-      "changeDir": "flat"
-    },
-    {
-      "rank": 20,
-      "skill": "RAG",
-      "category": "LLM・基盤モデル",
-      "currentMonth": 1,
-      "prevMonth": 4,
-      "changePct": -75.0,
-      "changeDir": "down"
     }
   ],
   "calendarHeatmap": [
-    {
-      "date": "2026-10-29",
-      "totalAiJobs": 72,
-      "topSkill": "Python"
-    },
     {
       "date": "2026-10-30",
       "totalAiJobs": 70,
@@ -348,37 +343,42 @@
       "date": "2026-11-28",
       "totalAiJobs": 94,
       "topSkill": "LLM"
+    },
+    {
+      "date": "2026-11-29",
+      "totalAiJobs": 95,
+      "topSkill": "Python"
     }
   ],
   "weeklyTopThree": {
     "weekOf": "2026-11-23",
     "skills": [
-      "LLM",
       "Python",
+      "LLM",
       "Claude"
     ],
     "percentages": [
-      -5.9,
-      -27.8,
-      9.1
+      61.5,
+      6.2,
+      25.0
     ],
-    "xPostTemplate": "今週の海外AI求人スキルTop3\n1位: LLM -5.9%\n2位: Python -27.8%\n3位: Claude +9.1%\n（2026-11-23週 / Remote OK+WWR集計）\n#AIスキル #生成AI"
+    "xPostTemplate": "今週の海外AI求人スキルTop3\n1位: Python +61.5%\n2位: LLM +6.2%\n3位: Claude +25.0%\n（2026-11-23週 / Remote OK+WWR集計）\n#AIスキル #生成AI"
   },
   "kpi": {
-    "totalAiJobsThisMonth": 2403,
-    "aiJobRatioPct": 75.2,
+    "totalAiJobsThisMonth": 2426,
+    "aiJobRatioPct": 76.0,
     "topRisingSkill": {
-      "name": "Gemini",
-      "changePct": 100.0
+      "name": "ElevenLabs",
+      "changePct": 200.0
     },
     "topFallingSkill": {
-      "name": "RAG",
-      "changePct": -75.0
+      "name": "Gemini",
+      "changePct": -33.3
     }
   },
   "companyWeekly": {
     "weekOf": "2026-11-23",
-    "lastVerified": "2026-11-28",
+    "lastVerified": "2026-11-29",
     "companies": [
       {
         "slug": "anthropic",
@@ -439,7 +439,7 @@
         "company": "OpenAI",
         "atsType": "ashby",
         "careersUrl": "https://openai.com/careers",
-        "jobCount": 875,
+        "jobCount": 876,
         "topSkills": [
           {
             "skill": "Python",
@@ -475,7 +475,7 @@
           },
           {
             "skill": "Spark",
-            "count": 9
+            "count": 10
           },
           {
             "skill": "MCP",
@@ -557,7 +557,7 @@
         "company": "Cohere",
         "atsType": "ashby",
         "careersUrl": "https://cohere.com/careers",
-        "jobCount": 122,
+        "jobCount": 121,
         "topSkills": [
           {
             "skill": "Python",
@@ -569,7 +569,7 @@
           },
           {
             "skill": "Kubernetes",
-            "count": 21
+            "count": 22
           },
           {
             "skill": "RAG",
@@ -602,7 +602,12 @@
         ],
         "newSkills": [],
         "droppedSkills": [],
-        "trendingSkills": []
+        "trendingSkills": [
+          {
+            "skill": "vLLM",
+            "deltaPct": 33
+          }
+        ]
       },
       {
         "slug": "perplexity",
@@ -680,11 +685,11 @@
         "company": "ElevenLabs",
         "atsType": "ashby",
         "careersUrl": "https://elevenlabs.io/careers",
-        "jobCount": 108,
+        "jobCount": 109,
         "topSkills": [
           {
             "skill": "ElevenLabs",
-            "count": 108
+            "count": 109
           },
           {
             "skill": "Python",
@@ -729,7 +734,12 @@
       }
     ],
     "globalNewSkills": [],
-    "globalTopRisers": []
+    "globalTopRisers": [
+      {
+        "skill": "vLLM",
+        "deltaPct": 33
+      }
+    ]
   },
   "japanLag": {
     "entries": [
