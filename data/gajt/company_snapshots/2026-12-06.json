@@ -1,0 +1,545 @@
+{
+  "anthropic": {
+    "slug": "anthropic",
+    "name": "Anthropic",
+    "company": "Anthropic",
+    "atsType": "greenhouse",
+    "careersUrl": "https://www.anthropic.com/jobs",
+    "jobCount": 667,
+    "topSkills": [
+      {
+        "skill": "GPT",
+        "count": 667
+      },
+      {
+        "skill": "Multimodal",
+        "count": 667
+      },
+      {
+        "skill": "Claude",
+        "count": 393
+      },
+      {
+        "skill": "Python",
+        "count": 183
+      },
+      {
+        "skill": "LLM",
+        "count": 156
+      },
+      {
+        "skill": "SQL",
+        "count": 69
+      },
+      {
+        "skill": "Kubernetes",
+        "count": 48
+      },
+      {
+        "skill": "MCP",
+        "count": 35
+      },
+      {
+        "skill": "PyTorch",
+        "count": 16
+      },
+      {
+        "skill": "BigQuery",
+        "count": 15
+      }
+    ],
+    "skillCounts": {
+      "GPT": 667,
+      "Multimodal": 667,
+      "Claude": 393,
+      "Python": 183,
+      "LLM": 156,
+      "SQL": 69,
+      "Kubernetes": 48,
+      "MCP": 35,
+      "PyTorch": 16,
+      "BigQuery": 15,
+      "Prompt Engineering": 15,
+      "Transformer": 14,
+      "Fine-tuning": 12,
+      "JAX": 12,
+      "Multi-Agent": 11,
+      "Terraform": 11,
+      "RLHF": 7,
+      "dbt": 6,
+      "Airflow": 6,
+      "Spark": 6,
+      "PostgreSQL": 4,
+      "Kafka": 4,
+      "Docker": 4,
+      "Google Vertex AI": 3,
+      "AI Agent": 3,
+      "TensorFlow": 3,
+      "Redis": 3,
+      "Foundation Model": 2,
+      "Computer Vision": 2,
+      "Anthropic API": 2,
+      "Triton": 2,
+      "Snowflake": 1,
+      "RAG": 1,
+      "Cursor": 1,
+      "Copilot": 1
+    },
+    "newSkills": [],
+    "droppedSkills": [],
+    "trendingSkills": []
+  },
+  "openai": {
+    "slug": "openai",
+    "name": "OpenAI",
+    "company": "OpenAI",
+    "atsType": "ashby",
+    "careersUrl": "https://openai.com/careers",
+    "jobCount": 884,
+    "topSkills": [
+      {
+        "skill": "Python",
+        "count": 224
+      },
+      {
+        "skill": "OpenAI API",
+        "count": 66
+      },
+      {
+        "skill": "LLM",
+        "count": 50
+      },
+      {
+        "skill": "SQL",
+        "count": 49
+      },
+      {
+        "skill": "Kubernetes",
+        "count": 40
+      },
+      {
+        "skill": "Terraform",
+        "count": 24
+      },
+      {
+        "skill": "Multimodal",
+        "count": 14
+      },
+      {
+        "skill": "GPT",
+        "count": 14
+      },
+      {
+        "skill": "MCP",
+        "count": 9
+      },
+      {
+        "skill": "Fine-tuning",
+        "count": 8
+      }
+    ],
+    "skillCounts": {
+      "Python": 224,
+      "OpenAI API": 66,
+      "LLM": 50,
+      "SQL": 49,
+      "Kubernetes": 40,
+      "Terraform": 24,
+      "Multimodal": 14,
+      "GPT": 14,
+      "MCP": 9,
+      "Fine-tuning": 8,
+      "Spark": 8,
+      "PyTorch": 8,
+      "RLHF": 7,
+      "Multi-Agent": 7,
+      "Kafka": 6,
+      "TensorFlow": 6,
+      "Airflow": 5,
+      "Transformer": 5,
+      "Docker": 5,
+      "FastAPI": 3,
+      "PostgreSQL": 2,
+      "Computer Vision": 2,
+      "Redis": 2,
+      "JAX": 2,
+      "Claude": 1,
+      "RAG": 1,
+      "Retrieval Augmented Generation": 1,
+      "Prompt Engineering": 1,
+      "Sora": 1,
+      "AI Agent": 1,
+      "vLLM": 1,
+      "dbt": 1,
+      "gRPC": 1,
+      "Gemini": 1,
+      "BigQuery": 1,
+      "Snowflake": 1
+    },
+    "newSkills": [],
+    "droppedSkills": [],
+    "trendingSkills": []
+  },
+  "xai": {
+    "slug": "xai",
+    "name": "xAI",
+    "company": "xAI",
+    "atsType": "greenhouse",
+    "careersUrl": "https://x.ai/careers",
+    "jobCount": 300,
+    "topSkills": [
+      {
+        "skill": "Python",
+        "count": 69
+      },
+      {
+        "skill": "SQL",
+        "count": 29
+      },
+      {
+        "skill": "Kubernetes",
+        "count": 18
+      },
+      {
+        "skill": "LLM",
+        "count": 16
+      },
+      {
+        "skill": "PyTorch",
+        "count": 13
+      },
+      {
+        "skill": "JAX",
+        "count": 13
+      },
+      {
+        "skill": "Spark",
+        "count": 11
+      },
+      {
+        "skill": "Kafka",
+        "count": 10
+      },
+      {
+        "skill": "Terraform",
+        "count": 10
+      },
+      {
+        "skill": "Transformer",
+        "count": 9
+      }
+    ],
+    "skillCounts": {
+      "Python": 69,
+      "SQL": 29,
+      "Kubernetes": 18,
+      "LLM": 16,
+      "PyTorch": 13,
+      "JAX": 13,
+      "Spark": 11,
+      "Kafka": 10,
+      "Terraform": 10,
+      "Transformer": 9,
+      "Docker": 9,
+      "Fine-tuning": 6,
+      "Ray": 5,
+      "gRPC": 5,
+      "BigQuery": 4,
+      "PostgreSQL": 4,
+      "vLLM": 4,
+      "Airflow": 3,
+      "Cursor": 3,
+      "TensorRT": 3,
+      "Snowflake": 2,
+      "Multimodal": 2,
+      "RLHF": 2,
+      "Triton": 2,
+      "Prompt Engineering": 1,
+      "BERT": 1,
+      "RAG": 1,
+      "Redis": 1
+    },
+    "newSkills": [],
+    "droppedSkills": [],
+    "trendingSkills": []
+  },
+  "mistral": {
+    "slug": "mistral",
+    "name": "Mistral AI",
+    "company": "Mistral AI",
+    "atsType": "lever",
+    "careersUrl": "https://mistral.ai/careers",
+    "jobCount": 0,
+    "topSkills": [],
+    "skillCounts": {},
+    "newSkills": [],
+    "droppedSkills": [],
+    "trendingSkills": []
+  },
+  "cohere": {
+    "slug": "cohere",
+    "name": "Cohere",
+    "company": "Cohere",
+    "atsType": "ashby",
+    "careersUrl": "https://cohere.com/careers",
+    "jobCount": 113,
+    "topSkills": [
+      {
+        "skill": "Python",
+        "count": 40
+      },
+      {
+        "skill": "LLM",
+        "count": 28
+      },
+      {
+        "skill": "Kubernetes",
+        "count": 21
+      },
+      {
+        "skill": "RAG",
+        "count": 14
+      },
+      {
+        "skill": "JAX",
+        "count": 12
+      },
+      {
+        "skill": "PyTorch",
+        "count": 12
+      },
+      {
+        "skill": "TensorFlow",
+        "count": 7
+      },
+      {
+        "skill": "Multimodal",
+        "count": 6
+      },
+      {
+        "skill": "SQL",
+        "count": 6
+      },
+      {
+        "skill": "Fine-tuning",
+        "count": 5
+      }
+    ],
+    "skillCounts": {
+      "Python": 40,
+      "LLM": 28,
+      "Kubernetes": 21,
+      "RAG": 14,
+      "JAX": 12,
+      "PyTorch": 12,
+      "TensorFlow": 7,
+      "Multimodal": 6,
+      "SQL": 6,
+      "Fine-tuning": 5,
+      "MCP": 5,
+      "Ray": 4,
+      "vLLM": 4,
+      "Prompt Engineering": 3,
+      "BigQuery": 3,
+      "Claude": 2,
+      "Multi-Agent": 2,
+      "dbt": 2,
+      "Snowflake": 2,
+      "RLHF": 2,
+      "Terraform": 2,
+      "Llama": 1,
+      "Mistral": 1,
+      "Triton": 1,
+      "Spark": 1,
+      "GPT": 1,
+      "Gemini": 1,
+      "Retrieval Augmented Generation": 1,
+      "Computer Vision": 1,
+      "AI Agent": 1,
+      "LangChain": 1,
+      "LlamaIndex": 1,
+      "Airflow": 1,
+      "TensorRT": 1,
+      "Transformer": 1,
+      "Docker": 1
+    },
+    "newSkills": [],
+    "droppedSkills": [],
+    "trendingSkills": []
+  },
+  "perplexity": {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "company": "Perplexity",
+    "atsType": "ashby",
+    "careersUrl": "https://www.perplexity.ai/careers",
+    "jobCount": 143,
+    "topSkills": [
+      {
+        "skill": "Python",
+        "count": 47
+      },
+      {
+        "skill": "LLM",
+        "count": 28
+      },
+      {
+        "skill": "Kubernetes",
+        "count": 20
+      },
+      {
+        "skill": "SQL",
+        "count": 15
+      },
+      {
+        "skill": "Snowflake",
+        "count": 8
+      },
+      {
+        "skill": "PostgreSQL",
+        "count": 7
+      },
+      {
+        "skill": "dbt",
+        "count": 7
+      },
+      {
+        "skill": "MCP",
+        "count": 6
+      },
+      {
+        "skill": "PyTorch",
+        "count": 5
+      },
+      {
+        "skill": "Multimodal",
+        "count": 5
+      }
+    ],
+    "skillCounts": {
+      "Python": 47,
+      "LLM": 28,
+      "Kubernetes": 20,
+      "SQL": 15,
+      "Snowflake": 8,
+      "PostgreSQL": 7,
+      "dbt": 7,
+      "MCP": 6,
+      "PyTorch": 5,
+      "Multimodal": 5,
+      "RAG": 5,
+      "Terraform": 5,
+      "TensorFlow": 4,
+      "JAX": 4,
+      "Docker": 3,
+      "Triton": 3,
+      "Redis": 3,
+      "Multi-Agent": 3,
+      "Transformer": 2,
+      "Spark": 2,
+      "Kafka": 2,
+      "Prompt Engineering": 2,
+      "Claude": 2,
+      "Fine-tuning": 1,
+      "Airflow": 1,
+      "gRPC": 1,
+      "Computer Vision": 1,
+      "TensorRT": 1,
+      "vLLM": 1,
+      "Weights & Biases": 1,
+      "Cursor": 1
+    },
+    "newSkills": [],
+    "droppedSkills": [],
+    "trendingSkills": []
+  },
+  "runway": {
+    "slug": "runway",
+    "name": "Runway",
+    "company": "Runway",
+    "atsType": "ashby",
+    "careersUrl": "https://runwayml.com/careers",
+    "jobCount": 3,
+    "topSkills": [
+      {
+        "skill": "Kubernetes",
+        "count": 1
+      }
+    ],
+    "skillCounts": {
+      "Kubernetes": 1
+    },
+    "newSkills": [],
+    "droppedSkills": [],
+    "trendingSkills": []
+  },
+  "elevenlabs": {
+    "slug": "elevenlabs",
+    "name": "ElevenLabs",
+    "company": "ElevenLabs",
+    "atsType": "ashby",
+    "careersUrl": "https://elevenlabs.io/careers",
+    "jobCount": 95,
+    "topSkills": [
+      {
+        "skill": "ElevenLabs",
+        "count": 95
+      },
+      {
+        "skill": "Python",
+        "count": 22
+      },
+      {
+        "skill": "LLM",
+        "count": 16
+      },
+      {
+        "skill": "Voice AI",
+        "count": 14
+      },
+      {
+        "skill": "SQL",
+        "count": 6
+      },
+      {
+        "skill": "Kubernetes",
+        "count": 5
+      },
+      {
+        "skill": "AI Agent",
+        "count": 4
+      },
+      {
+        "skill": "Terraform",
+        "count": 3
+      },
+      {
+        "skill": "MCP",
+        "count": 3
+      },
+      {
+        "skill": "dbt",
+        "count": 3
+      }
+    ],
+    "skillCounts": {
+      "ElevenLabs": 95,
+      "Python": 22,
+      "LLM": 16,
+      "Voice AI": 14,
+      "SQL": 6,
+      "Kubernetes": 5,
+      "AI Agent": 4,
+      "Terraform": 3,
+      "MCP": 3,
+      "dbt": 3,
+      "BigQuery": 2,
+      "Claude": 2,
+      "Multimodal": 1,
+      "Cursor": 1
+    },
+    "newSkills": [],
+    "droppedSkills": [],
+    "trendingSkills": []
+  }
+}
