@@ -1,0 +1,15 @@
+{
+  "date": "2027-01-01",
+  "fetched": "2027-01-01T03:30:41.456814+00:00",
+  "sources": {
+    "remote_ok": {
+      "url": "https://remoteok.com/api",
+      "count": 100
+    },
+    "wwr": {
+      "url": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+      "count": 25
+    }
+  },
+  "totalJobs": 125
+}
